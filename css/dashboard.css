@@ -1,0 +1,462 @@
+/* ROOT biar warna konsisten */
+:root{
+    --pink-soft: #f3cfd4;
+    --pink-cream: #f7eaea;
+    --sage: #b7c7b1;
+    --sage-soft: #e8f0eb;
+    --cream: #fffaf5;
+    --text-dark: #7a5c5c;
+}
+
+/* BODY */
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, var(--pink-cream), var(--sage-soft));
+    min-height: 100vh;  
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 260px;
+    background: linear-gradient(to bottom, #b7c7b1, #a8bfa0);
+    color: white;
+    padding: 30px 22px;
+    border-radius: 0 45px 45px 0;
+    box-shadow: 6px 0 18px rgba(0,0,0,0.15);
+}
+
+.sidebar h2 {
+    text-align: center;
+    margin-bottom: 35px;
+    font-weight: 700;
+    font-size: 1.6em;
+    letter-spacing: 1px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li {
+    margin: 16px 0;
+}
+
+.sidebar a {
+    text-decoration: none;
+    color: #fffdf7;
+    padding: 12px 18px;
+    display: block;
+    border-radius: 16px;
+    transition: 0.3s ease;
+    font-weight: 500;
+}
+
+.sidebar a:hover {
+    background: rgba(255,255,255,0.25);
+    transform: translateX(5px);
+}
+
+.sidebar .logout {
+    margin-top: 25px;
+    background: rgba(255,255,255,0.2);
+}
+
+/* MAIN CONTENT */
+header {
+    background: linear-gradient(135deg, #fff1f1, #eef5f0);
+    padding: 45px;
+    border-radius: 40px;
+    text-align: left;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.08);
+    position: relative;
+    overflow: hidden;
+}
+
+header::after {
+    content: "📚✨";
+    position: absolute;
+    font-size: 6rem;
+    opacity: 0.15;
+    right: 30px;
+    bottom: 20px;
+}
+
+header h1 {
+    font-size: 2.6em;
+    font-weight: 800;
+    color: #6b4b4b;
+}
+
+header p {
+    color: #7a6a6a;
+    font-size: 1.2em;
+    margin-top: 10px;
+}
+
+
+
+
+/* CARD */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.card {
+    background: linear-gradient(160deg, #fffafa, #f4f7f5);
+    border-radius: 30px;
+    padding: 32px 28px;
+    text-align: center;
+
+    /* shadow lebih halus */
+    box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+
+    transition: transform .25s ease, box-shadow .25s ease;
+    position: relative;
+}
+
+.card::before {
+    content: "📖";
+    position: absolute;
+    font-size: 3rem;
+    top: -14px;
+    right: 22px;
+    opacity: 0.15;
+}
+
+.card:hover {
+    /* hover tetap hidup tapi kalem */
+    transform: translateY(-4px);
+    box-shadow: 0 8px 22px rgba(0,0,0,0.1);
+}
+
+
+.card h3 {
+    color: #6f8f7a;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 2.2em;
+    font-weight: 800;
+    color: #d49aa0;
+}
+
+
+
+
+
+/* ABOUT SECTION */
+.about{
+  background: linear-gradient(to right, #fffaf1, #f3efe8);
+  padding: 4rem 8%;
+}
+
+.about .heading{
+  text-align: center;
+  font-size: 4rem;
+  color: #6b5b4f;
+  margin-bottom: 4rem;
+}
+
+.about .heading span{
+  color: #e6a6b5; /* pink soft */
+}
+
+.about .row {
+  display: flex;
+  align-items: center;
+  gap: 4rem;
+  flex-wrap: wrap;
+}
+
+.about .row .video-container{
+  flex: 1 1 40rem;
+  position: relative;
+  border-radius: 2rem;
+  overflow: hidden;
+  box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.08);
+  background-color:#fffaf1;
+  padding-bottom: 56.25%;
+  height: 0;
+}
+
+.about .row .video-container video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.about .row .content{
+  flex: 1 1 45%;
+  padding: 2rem;
+}
+
+.about .row .content h3{
+  font-size: 4.5rem;
+  color: #6b5b4f;
+  margin-bottom: 1.5rem;
+  border-left: 0.6rem solid #b9cbb7; /* sage */
+  padding-left: 1.5rem;
+  font-weight: 600;
+}
+
+.about .row .content p{
+  font-size: 1.6rem;
+  color: #7a6a5f;
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+}
+
+/* BUTTON */
+.about .btn{
+  display: inline-block;
+  padding: 1rem 2.8rem;
+  background: linear-gradient(to right, #e6a6b5, #b9cbb7);
+  color: white;
+  border-radius: 3rem;
+  font-size: 1.6rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: .3s ease;
+}
+
+.about .btn:hover{
+  opacity: 0.85;
+  transform: translateY(-2px);
+}
+
+
+/* ===============================
+   PRODUCTS SECTION (CLEAN & FIX)
+================================ */
+
+.products{
+  width: 100%;
+  padding: 1rem 3%;
+  background: linear-gradient(to bottom, #fffaf1, #f3efe8);
+}
+
+/* ===== HEADING ===== */
+.products .heading{
+  text-align: center;
+  padding: 2rem ;
+  font-size: 6rem;
+  color: #6b5b4f;
+  margin-bottom: 3rem;
+}
+
+.products .heading span{
+  color: #e6a6b5;
+}
+
+/* ===== GRID ===== */
+.products .box-container{
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 2rem;
+  align-items: stretch;
+}
+
+/* ===== CARD ===== */
+.products .box{
+  background: #fffdf9;
+  border-radius: 1.8rem;
+  box-shadow: 0 0.5rem 1.5rem rgba(0,0,0,0.08);
+  overflow: hidden;
+  transition: 0.3s ease;
+}
+
+.products .box:hover{
+  transform: translateY(-6px);
+}
+
+/* ===== IMAGE ===== */
+.products .box .image{
+  width:100%;
+  height: 379px;              /* PENTING: bikin semua sama */
+  overflow: hidden;
+}
+
+.products .box .image img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;          /* biar nggak gepeng */
+}
+
+/* ===== CONTENT ===== */
+.products .box .content{
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.products .box .content h3{
+  font-size: 1.5rem;
+  color: #6b5b4f;
+  margin-bottom: 0.4rem;
+}
+
+.products .box .content .price{
+  font-size: 1.4rem;
+  color: #e6a6b5;
+  margin-bottom: 1rem;
+}
+
+/* ===== BUTTON ===== */
+.products .box .content .btn{
+  display: inline-block;
+  padding: 0.5rem 1.4rem;
+  font-size: 1.2rem;
+  border-radius: 2rem;
+  background: linear-gradient(to right, #e6a6b5, #b9cbb7);
+  color: #fff;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.products .box .content .btn:hover{
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+
+.btn{
+  display: inline-block;
+  padding: 0.6rem 1.4rem;
+  font-size: 1.2rem;
+  border-radius: 2rem;
+  background: linear-gradient(to right, #e6a6b5, #b9cbb7);
+  color: #fff;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover{
+  opacity: 0.9;
+}
+
+
+/* ===============================
+   REVIEW SECTION FINAL
+================================ */
+
+.review{
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 4rem;
+  padding: 5rem 8%;
+  background: linear-gradient(to bottom, #fffaf1, #f3efe8);
+  align-items: flex-start;
+}
+
+/* JUDUL */
+.review .heading{
+  font-size: 5rem;
+  line-height: 1.1;
+  color: #6b5b4f;
+}
+
+.review .heading span{
+  color: #e6a6b5;
+}
+
+/* CONTAINER CARD */
+.review .box-container{
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+/* CARD */
+.review .box{
+  background: #fffdf9;
+  border-radius: 2rem;
+  padding: 2.5rem 2.5rem 3.5rem;
+  box-shadow: 0 0.8rem 2rem rgba(0,0,0,0.08);
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+/* STARS */
+.review .box .stars{
+  margin-bottom: 1.5rem;
+}
+
+.review .box .stars i{
+  color: #e6a6b5;
+  font-size: 1.6rem;
+}
+
+/* TEKS */
+.review .box p{
+  font-size: 1.35rem;
+  color: #7a6a5f;
+  line-height: 1.8;
+  margin-bottom: 2.5rem;
+  max-width: 90%;
+}
+
+/* USER */
+.review .box .user{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: auto;
+}
+
+.review .box .user img{
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #fdecef;
+  margin-bottom: 0.8rem;
+}
+
+.review .box .user h3{
+  font-size: 1.3rem;
+  color: #6b5b4f;
+}
+
+.review .box .user span{
+  font-size: 1.1rem;
+  color: #b7a7a0;
+}
+
+/* QUOTE ICON */
+.review .box .fa-quote-right{
+  position: absolute;
+  bottom: 2rem;
+  right: 2rem;
+  font-size: 3rem;
+  color: #ffe1ea;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px){
+  .review{
+    grid-template-columns: 1fr;
+  }
+
+  .review .heading{
+    text-align: center;
+  }
+}
+
+
+
+
+
